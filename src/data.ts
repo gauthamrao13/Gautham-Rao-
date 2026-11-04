@@ -121,6 +121,21 @@ export const EXPERIENCE_DATA: WorkExperience[] = [
     ]
   }
 ];
+role: "Accounting & Finance Executive",
+    company: "Jai Vaibhav Laxmi Finance",
+    location: "Pune, India",
+    duration: "November 2024 – May 2025",
+    bullets: [
+      "Monitored daily cash flow, prepared bank balance reports and reconciled cash and card receipts against bank statements, investigating discrepancies and following up on outstanding chargebacks.",
+      "Performed bank and ledger reconciliations, investigated unmatched transactions and resolved discrepancies to maintain accurate financial records.",
+      "Maintained purchase and sales ledgers using Zoho Books, processed invoices, prepared journal entries and supported accounting activities for the firm and small business clients.",
+      "Allocated incoming payments, investigated unallocated transactions and cleared suspense account items by matching entries to the correct accounts.",
+      "Processed monthly payroll for 20–30 employees, calculated salaries and deductions, maintained payroll records and ensured timely salary payments.",
+      "Supported year-end accounts preparation, maintained supporting schedules and organised financial documentation.",
+      "Maintained accurate, confidential digital financial records and supported reliable financial reporting and day-to-day accounting operations."
+    ]
+  }
+];
 
 export const EDUCATION_DATA: EducationItem[] = [
   {
@@ -128,7 +143,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     institution: "Lancaster University (Top 10 UK Institution)",
     location: "Lancaster, United Kingdom",
     duration: "2025 – 2026",
-    gpaOrGrade: "Ongoing Candidateship",
+    gpaOrGrade: "Completed – 2026",
     relevantModules: [
       "Risk Management",
       "Financial Markets & Institutions",

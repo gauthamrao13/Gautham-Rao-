@@ -111,17 +111,17 @@ export const EXPERIENCE_DATA: WorkExperience[] = [
     location: "India",
     duration: "2023 – 2024",
     bullets: [
-      "Conducted detailed financial data analysis to support automated audit and internal compliance processes, auditing full balance sheets and income statements to identify outliers",
-      "Performed detailed credit risk awareness and liquidity checks on counterparties by examining cash flows, working capital trends, and debt service coverage statistics",
-      "Evaluated corporate treasury flows and cash positioning dashboards, auditing incoming and outgoing transactions to identify liquidity risks in standard payment pipelines",
-      "Formulated comprehensive, highly structured financial reporting models in Excel leveraging pivot tables, LOOKUP, conditional matrices, and automated validation filters to expedite audit delivery",
-      "Gained working exposure to Power BI and Tableau for synthesizing multi-source financial risk indicators into highly presentable client-facing executive dashboards",
-      "Engineered automated SQL queries and data auditing workflows, substantially streamlining duplicate transaction detection and reducing verification processing cycles from 3 days to hours",
-      "Collaborated with risk consultants and compliance controllers to ensure corporate balance sheets complied meticulously with internal standards and federal audit regulations"
+      "Conducted financial data analysis to support audit and internal compliance processes, reviewing balance sheets and income statements to identify discrepancies.",
+      "Performed credit risk and liquidity checks by examining cash flows, working capital trends and debt-related financial information.",
+      "Reviewed incoming and outgoing transactions to identify discrepancies and support accurate financial reporting.",
+      "Prepared Excel-based financial reports using pivot tables, LOOKUP functions and data validation tools.",
+      "Gained exposure to Power BI and Tableau for presenting financial and operational data.",
+      "Used SQL and data analysis techniques to identify duplicate transactions and support audit verification.",
+      "Collaborated with finance and compliance teams to maintain accurate records and support internal control procedures."
     ]
-  }
-];
-role: "Accounting & Finance Executive",
+  },
+  {
+    role: "Accounting & Finance Executive",
     company: "Jai Vaibhav Laxmi Finance",
     location: "Pune, India",
     duration: "November 2024 – May 2025",
@@ -132,7 +132,7 @@ role: "Accounting & Finance Executive",
       "Allocated incoming payments, investigated unallocated transactions and cleared suspense account items by matching entries to the correct accounts.",
       "Processed monthly payroll for 20–30 employees, calculated salaries and deductions, maintained payroll records and ensured timely salary payments.",
       "Supported year-end accounts preparation, maintained supporting schedules and organised financial documentation.",
-      "Maintained accurate, confidential digital financial records and supported reliable financial reporting and day-to-day accounting operations."
+      "Maintained accurate and confidential digital financial records and supported day-to-day accounting operations."
     ]
   }
 ];

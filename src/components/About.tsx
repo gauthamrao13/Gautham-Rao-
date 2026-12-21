@@ -7,11 +7,12 @@ interface AboutProps {
 
 export default function About({ isDarkMode }: AboutProps) {
   const highlights = [
-    "Expert level Financial Reporting & Statement auditing practices",
-    "Comprehensive credit analysis & debt ratio evaluation",
-    "Specialized in three-statement corporate valuation modelling",
-    "Deep exposure to Treasury operations & Capital Market mechanics",
-    "Advanced Microsoft Excel user with foundational SQL & Python knowledge"
+    "Sales and purchase ledgers, bank reconciliations and suspense clearing",
+    "Month-end journals, accruals and year-end accounts",
+    "GST (VAT) returns, payroll and petty cash",
+    "Audit support across SAP, Sage, Xero, CODA and Zoho Books",
+    "Automation with Excel, VBA, SQL, ChatGPT and Claude",
+    "Three-statement financial modelling and DCF valuation"
   ];
 
   return (
@@ -47,19 +48,19 @@ export default function About({ isDarkMode }: AboutProps) {
             <h3 className={`text-xl sm:text-2xl font-bold tracking-tight ${
               isDarkMode ? "text-slate-200" : "text-slate-800"
             }`}>
-              Finance Postgraduate Trained on Valuations, Risk Frameworks & Data
+              Finance Graduate with Hands-on Accounting, Audit & Automation Experience
             </h3>
             
             <p className={`text-base leading-relaxed ${
               isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
             }`}>
-              With an rigorous academic foundation and hands-on exposure to audit processes, compliance, and reporting cycles, I specialise in distilling multidimensional raw transaction datasets into highly reliable business projections. I believe inside a volatile credit environment, risk transparency and treasury stewardship represent a bank's most primary assets.
+              I came into accounting through practice rather than theory. At Laxmi Finance I kept the books end to end for the firm and its small business clients, from invoices and petty cash through to GST returns and bank reconciliations. At Dexian, working within an in-house audit team, I saw the same numbers from the other side: what makes a record reliable and what a reviewer will question.
             </p>
 
             <p className={`text-base leading-relaxed ${
               isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
             }`}>
-              During my studies for my MSc at Lancaster University, I have acquired advanced competencies in credit risk identification, money intermediation pipelines, and quantitative methodologies. These methodologies bolster my execution of corporate valuations and audit routines with utmost precision.
+              My MSc at Lancaster University added a wider understanding of risk, regulation and financial markets. I am now building my career in UK finance, working towards ACCA/CIMA, and I look for ways to make every process faster and more accurate.
             </p>
 
             {/* Quick bullets */}
@@ -93,7 +94,7 @@ export default function About({ isDarkMode }: AboutProps) {
                 Target Positions:
               </h4>
               <div className="flex flex-wrap gap-1.5 font-sans">
-                {["Financial Analyst", "Treasury Analyst", "Banking Analyst", "Banking Operations", "Corporate Finance", "Internal Audit", "Compliance"].map((tag) => (
+                {["Finance Assistant", "Accounts Assistant", "Accounts Receivable", "Accounts Payable", "Credit Control", "Financial Analyst", "Banking Operations", "Internal Audit"].map((tag) => (
                   <span 
                     key={tag}
                     className="text-[10px] font-mono px-2 py-1 bg-slate-500/5 text-slate-400 rounded-md border border-slate-500/10"

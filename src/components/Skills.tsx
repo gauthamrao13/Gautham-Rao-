@@ -8,19 +8,19 @@ export default function Skills({ isDarkMode }: SkillsProps) {
   // Domain knowledge, engineering tools, and soft competencies
   const groups = [
     {
-      title: "Finance & Banking Domain",
+      title: "Accounting & Finance",
       icon: TrendingUp,
       color: "from-amber-500 to-[#D4AF37]",
       skills: [
-        "Financial Statement Analysis",
-        "Financial Modeling (Three-Statement)",
-        "Discounted Cash Flow (DCF) Valuation",
-        "Liquidity & Ratio Auditing",
-        "Corporate Finance Frameworks",
-        "Credit Risk Metrics (LGD & PD)",
-        "Liquidity & Treasury Stewardship",
-        "Internal & External Auditing Rules",
-        "Regulatory & Basel Compliance Checks"
+        "Sales & Purchase Ledgers",
+        "Bank, Card & Cash Reconciliation",
+        "Suspense Clearing & Cash Allocation",
+        "Journals, Accruals & Month-End Close",
+        "Year-End Accounts",
+        "GST / VAT Returns, Payroll & Petty Cash",
+        "Audit Support & Internal Controls",
+        "Financial Modelling & DCF Valuation",
+        "Credit Risk Metrics (LGD & PD)"
       ]
     },
     {
@@ -31,9 +31,9 @@ export default function Skills({ isDarkMode }: SkillsProps) {
         "Advanced Microsoft Excel (VBA, XLOOKUP, Pivot Tables, Macros)",
         "Structured Query Language (SQL) Querying",
         "Financial Dashboarding (Power BI & Tableau)",
-        "Python (Scientific Data Stack - Pandas, NumPy)",
-        "Qualitative Data Cleansing & Validation",
-        "ERP Financial Reporting Systems (SAP/Oracle)"
+        "Python (foundational: Pandas, NumPy)",
+        "AI Tools for Automation (ChatGPT, Claude)",
+        "Accounting Systems (SAP, Sage, Xero, CODA, Zoho Books)"
       ]
     },
     {

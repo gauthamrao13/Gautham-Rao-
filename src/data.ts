@@ -2,15 +2,15 @@ import { ProjectItem, WorkExperience, EducationItem, CertificationItem } from ".
 
 export const PERSONAL_BIO = {
   fullName: "Gautham Rao",
-  professionalTitle: "Banking & Finance Professional",
-  tagline: "Bridging the gap between empirical financial theory and robust market analytics. Enthusiastic about Financial Analysis, Risk Analysis, Banking Analysis, and Treasury operations.",
+  professionalTitle: "Finance & Accounting Professional",
+  tagline: "Hands-on bookkeeping, reconciliation and audit experience, backed by an MSc in Money, Banking & Finance. I keep the numbers accurate and use Excel, SQL and AI tools to automate the repetitive work.",
   email: "gauthamrao13@outlook.com",
   phone: "+44 7553349858",
   location: "United Kingdom",
   openToOpportunities: "United Kingdom & Worldwide",
   linkedinUrl: "https://www.linkedin.com/in/gautham-rao-852b70232/",
   githubUrl: "https://github.com/gauthamrao13",
-  aboutMeParagraph: "Deeply passionate financial researcher holding an MSc in Money, Banking & Finance from Lancaster University and a Bachelor of Commerce (Accounting & Finance). Specializes in quantitative financial statement analysis, credit risk evaluation, and corporate valuation frameworks. Combining core financial principles with advanced analytical tools like Excel, SQL, and Power BI to translate complex data sets into highly strategic, actionable banking and risk insights.",
+  aboutMeParagraph: "Finance graduate with an MSc in Money, Banking & Finance from Lancaster University and a Bachelor of Commerce (Accounting & Finance), with over two years of experience across bookkeeping, accounts receivable and payable, reconciliations and audit. I have kept the books end to end for a private finance firm and its clients, worked inside an in-house audit team across SAP, Sage, Xero and CODA, and automated manual reconciliations with Excel, VBA, SQL, ChatGPT and Claude.",
   keyStats: [
     { value: "2+", label: "Years of Experience" },
     { value: "7+", label: "Financial Models Shipped" },
@@ -106,33 +106,47 @@ export const PROJECTS_DATA: ProjectItem[] = [
 
 export const EXPERIENCE_DATA: WorkExperience[] = [
   {
-    role: "Junior Analyst / Auditor",
-    company: "Dexian",
-    location: "India",
-    duration: "2023 – 2024",
+    role: "Administrator",
+    company: "Travelodge",
+    location: "United Kingdom",
+    duration: "Nov 2026 – Present",
     bullets: [
-      "Conducted financial data analysis to support audit and internal compliance processes, reviewing balance sheets and income statements to identify discrepancies.",
-      "Performed credit risk and liquidity checks by examining cash flows, working capital trends and debt-related financial information.",
-      "Reviewed incoming and outgoing transactions to identify discrepancies and support accurate financial reporting.",
-      "Prepared Excel-based financial reports using pivot tables, LOOKUP functions and data validation tools.",
-      "Gained exposure to Power BI and Tableau for presenting financial and operational data.",
-      "Used SQL and data analysis techniques to identify duplicate transactions and support audit verification.",
-      "Collaborated with finance and compliance teams to maintain accurate records and support internal control procedures."
+      "Reconcile daily card and cash takings, process invoices and receipts, and follow up chargebacks to resolution.",
+      "Manage the shared inbox, telephone and written correspondence, resolving queries and escalating issues promptly.",
+      "Carry out data entry, filing, document control and scheduling, keeping records accurate and GDPR-compliant."
     ]
   },
   {
     role: "Accounting & Finance Executive",
-    company: "Jai Vaibhav Laxmi Finance",
+    company: "Laxmi Finance",
     location: "Pune, India",
-    duration: "November 2024 – May 2025",
+    duration: "Nov 2024 – May 2025",
     bullets: [
-      "Monitored daily cash flow, prepared bank balance reports and reconciled cash and card receipts against bank statements, investigating discrepancies and following up on outstanding chargebacks.",
-      "Performed bank and ledger reconciliations, investigated unmatched transactions and resolved discrepancies to maintain accurate financial records.",
-      "Maintained purchase and sales ledgers using Zoho Books, processed invoices, prepared journal entries and supported accounting activities for the firm and small business clients.",
-      "Allocated incoming payments, investigated unallocated transactions and cleared suspense account items by matching entries to the correct accounts.",
-      "Processed monthly payroll for 20–30 employees, calculated salaries and deductions, maintained payroll records and ensured timely salary payments.",
-      "Supported year-end accounts preparation, maintained supporting schedules and organised financial documentation.",
-      "Maintained accurate and confidential digital financial records and supported day-to-day accounting operations."
+      "Maintained purchase and sales ledgers in Zoho Books for the firm and its small business clients, processing sales and purchase invoices, customer receipts and supplier payments.",
+      "Performed bank and ledger reconciliations, reconciling card and cash receipts to bank statements, investigating unmatched transactions and following up chargebacks until resolved.",
+      "Allocated incoming payments and cleared suspense account items by tracing and matching unallocated entries to the correct customer and nominal accounts.",
+      "Prepared GST returns (India’s Goods and Services Tax, which replaced VAT in 2017) for the firm and its clients, and recorded and reconciled petty cash expenses.",
+      "Used SQL, ChatGPT and Claude to automate routine bank matching and daily reporting, reducing repetitive manual work and errors.",
+      "Monitored daily cash flow and produced daily bank balance reporting, giving the firm a clear, up-to-date view of its cash position.",
+      "Completed year-end accounts and supporting schedules, and ran monthly payroll for 20–30 employees, calculating salaries and deductions.",
+      "Maintained accurate and confidential digital financial records."
+    ]
+  },
+  {
+    role: "Junior Auditor / Analyst",
+    company: "Dexian, In-house Finance & Audit Team",
+    location: "India",
+    duration: "Jan 2023 – Oct 2024",
+    bullets: [
+      "Prepared month-end journals, accruals, reconciliations and reporting schedules across the India and US entities, supporting a month-end close of approximately 6–7 working days.",
+      "Reconciled payment and payroll data to the general ledger in CODA, SAP, Sage, Xero and Zoho Books, checking postings and supporting documents and clearing differences to deadline.",
+      "Investigated discrepancies in vendor invoices and payment records in SAP and Vendor Management Systems (VMS), working with internal teams and vendors to resolve them.",
+      "Automated manual reconciliations and reporting using advanced Excel and VBA, SQL queries, and ChatGPT and Claude to build and debug scripts, saving approximately 4–5 hours of manual work and improving accuracy.",
+      "Used SQL to identify duplicate transactions and support audit verification.",
+      "Coordinated intercompany transactions between the India and US entities, checking charges were accurate, approved and posted to the correct period.",
+      "Processed monthly payroll payments for approximately 1,000 employees in India and a smaller US workforce, validating inputs and ensuring accurate, on-time payment.",
+      "Produced weekly KPI and performance reports for senior directors, using Power BI and Tableau to present variances and trends to finance and non-finance colleagues across a team of 30–40.",
+      "Supported internal audits and credit and liquidity checks by reviewing cash flows, working capital and financial statements, strengthening audit readiness and internal controls."
     ]
   }
 ];
@@ -154,7 +168,7 @@ export const EDUCATION_DATA: EducationItem[] = [
   },
   {
     degree: "Bachelor of Commerce (BCom) - Accounting & Finance Focus",
-    institution: "Pune University",
+    institution: "Savitribai Phule Pune University",
     location: "India",
     duration: "2019 – 2022",
     gpaOrGrade: "8.43 CGPA (Distinction)",

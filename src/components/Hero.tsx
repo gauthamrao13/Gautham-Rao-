@@ -66,7 +66,7 @@ export default function Hero({ isDarkMode }: HeroProps) {
               <p className={`text-lg md:text-xl font-mono tracking-tight max-w-2xl font-medium ${
                 isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
               }`}>
-                Banking & Finance Professional
+                Finance & Accounting Professional
               </p>
             </div>
 
@@ -74,7 +74,7 @@ export default function Hero({ isDarkMode }: HeroProps) {
             <p className={`text-base md:text-lg leading-relaxed max-w-2xl ${
               isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
             }`}>
-              Postgraduate student with robust analytical training, focusing on financial risk, banking, and treasury analysis. Passionate about applying quantitative models and risk frameworks to drive robust institutional decision-making.
+              MSc finance graduate with over two years of bookkeeping, reconciliation and audit experience. I keep ledgers accurate, close the month on time and automate the repetitive work with Excel, SQL and AI tools.
             </p>
 
             {/* View on LinkedIn Button targeting bottom page as explicitly requested */}

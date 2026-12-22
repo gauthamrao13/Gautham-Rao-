@@ -65,7 +65,7 @@ export default function App() {
               Gautham Rao
             </h2>
             <p className="text-[10px] font-mono tracking-widest text-[#D4AF37]/80 animate-pulse uppercase">
-              Connecting Market Tickers...
+              Loading portfolio...
             </p>
           </div>
 
@@ -75,9 +75,9 @@ export default function App() {
           </div>
         </div>
 
-        {/* Footnote stating terminal status */}
+        {/* Footnote */}
         <div className="absolute bottom-8 text-[9px] font-mono text-slate-500 uppercase tracking-widest">
-          Secured Bloomberg Terminal Link v2.026 - Live
+          Finance and valuation portfolio
         </div>
       </div>
     );
@@ -88,7 +88,7 @@ export default function App() {
       isDarkMode ? "bg-[#0B1426] text-[#F8FAFC]" : "bg-slate-50 text-slate-800"
     }`}>
       
-      {/* 1. Live Bloomberg Billboard */}
+      {/* 1. Finance headlines strip */}
       <div className="fixed top-0 left-0 right-0 z-[60]">
         <Ticker />
       </div>

@@ -25,26 +25,26 @@ export const PROJECTS_DATA: ProjectItem[] = [
     id: "tesla-dcf",
     title: "Tesla Inc. Intrinsic Valuation Model (DCF)",
     category: "Valuation",
-    description: "Developed a comprehensive three-statement discounted cash flow (DCF) valuation model for Tesla, projecting future cash flows and calculating intrinsic value using standard pro-forma forecasting methodologies.",
-    keySkills: ["Valuation Modelling", "WACC Estimation", "Pro-forma Forecasting", "Sensitivity Analysis", "Advanced Excel"],
+    description: "A five-year free cash flow DCF of Tesla with bull, base and bear cases, a terminal value, and a sensitivity table for WACC and long-term growth. It values the core business only, so it leaves out robotaxi, energy storage and AI.",
+    keySkills: ["Valuation Modelling", "Scenario Analysis", "Cash Flow Forecasting", "Sensitivity Analysis", "Python & Excel"],
     excelUrl: "/assets/Tesla_DCF_Valuation_Model.xlsx",
     googleSheetUrl: "https://docs.google.com/spreadsheets/d/1xRBssxv0Uqqszb0xBxN5EtSH5_gQggi6BjTwHFNZTfs/edit?usp=drive_link",
     metrics: [
       { label: "Valuation Methodology", value: "Discounted Cash Flow (DCF)" },
-      { label: "Analysis Horizon", value: "5-Year Pro-Forma Forecast" }
+      { label: "Analysis Horizon", value: "2026–2030, Three Scenarios" }
     ]
   },
   {
     id: "barclays-valuation",
-    title: "Barclays PLC Corporate Valuation & Forecasting Model",
+    title: "Barclays PLC Equity Valuation Model (DDM)",
     category: "Financial Modeling",
-    description: "Constructed a professional corporate valuation and five-year pro-forma forecast model for Barclays PLC studying historical credit assets, operating margins, capital ratios, and leverage indicators.",
-    keySkills: ["Operating Models", "Credit Metrics", "Capital Ratios", "Valuation Analysis", "Financial Modeling"],
+    description: "A dividend discount valuation of Barclays with five-year dividend projections and a CAPM cost of equity, cross-checked against a return-on-equity and price-to-book approach, with a sensitivity table.",
+    keySkills: ["Dividend Discount Model", "CAPM", "Price-to-Book Cross-Check", "Sensitivity Analysis", "Python & Excel"],
     excelUrl: "/assets/Barclays_Valuation_Model.xlsx",
     googleSheetUrl: "https://docs.google.com/spreadsheets/d/1P_m0GYJN-Mld-qLxUnebRbpUvDbXW6oPceF8dL5Pm-4/edit?usp=drive_link",
     metrics: [
-      { label: "Analysis Focus", value: "Operating Performance" },
-      { label: "Reporting Standards", value: "IFRS / UK GAAP Compliant" }
+      { label: "Valuation Methodology", value: "Dividend Discount Model (DDM)" },
+      { label: "Analysis Horizon", value: "2025–2029" }
     ]
   },
   {

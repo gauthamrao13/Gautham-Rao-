@@ -3,14 +3,14 @@ import { ProjectItem, WorkExperience, EducationItem, CertificationItem } from ".
 export const PERSONAL_BIO = {
   fullName: "Gautham Rao",
   professionalTitle: "Finance & Accounting Professional",
-  tagline: "Hands-on bookkeeping, reconciliation and audit experience, backed by an MSc in Money, Banking & Finance. I keep the numbers accurate and use Excel, SQL and AI tools to automate the repetitive work.",
+  tagline: "I am a finance graduate with an MSc in Money, Banking & Finance from Lancaster University and more than two years of experience in accounting and audit. I keep financial records that stand up to scrutiny, and I build valuation models that explain what the numbers mean.",
   email: "gauthamrao13@outlook.com",
   phone: "+44 7553349858",
   location: "United Kingdom",
   openToOpportunities: "United Kingdom & Worldwide",
   linkedinUrl: "https://www.linkedin.com/in/gautham-rao-852b70232/",
   githubUrl: "https://github.com/gauthamrao13",
-  aboutMeParagraph: "Finance graduate with an MSc in Money, Banking & Finance from Lancaster University and a Bachelor of Commerce (Accounting & Finance), with over two years of experience across bookkeeping, accounts receivable and payable, reconciliations and audit. I have kept the books end to end for a private finance firm and its clients, worked inside an in-house audit team across SAP, Sage, Xero and CODA, and automated manual reconciliations with Excel, VBA, SQL, ChatGPT and Claude.",
+  aboutMeParagraph: "My career began in the detail. At Dexian, I worked in an in-house audit team across Indian and US entities, preparing month-end journals, investigating discrepancies and reporting to senior directors. At Laxmi Finance, I kept the books for the firm and its small business clients, from daily ledgers to year-end accounts. Between them I learned how a figure is produced, and what it takes for someone else to rely on it. At Lancaster University, I studied risk management, financial markets and quantitative methods. I now apply that training to independent research: a dividend discount valuation of Barclays, a discounted cash flow model of Tesla, and a £50 million portfolio analysis for a fictional family office. I am based in the UK and working towards the CIMA qualification. I am looking for a role where careful accounting and sound analysis matter equally.",
   keyStats: [
     { value: "2+", label: "Years of Experience" },
     { value: "7+", label: "Financial Models Shipped" },
@@ -182,13 +182,13 @@ export const EDUCATION_DATA: EducationItem[] = [
     keyFocus: "First-class honors emphasizing rigorous financial reporting standards, costing structures, corporate tax compliance, and auditing methodology."
   },
   {
-    degree: "US CMA (Certified Management Accountant) Candidate",
-    institution: "Institute of Management Accountants (IMA, USA)",
-    location: "International",
-    duration: "Currently Pursuing",
-    gpaOrGrade: "Candidate in Study",
+    degree: "CIMA Professional Qualification",
+    institution: "Chartered Institute of Management Accountants (CIMA)",
+    location: "United Kingdom",
+    duration: "Working Towards",
+    gpaOrGrade: "",
     isCurrentlyPursuing: true,
-    keyFocus: "Acquiring advanced mastery over planning, budgeting, strategic financial management, financial statement decision frameworks, and corporate ethics guidelines."
+    keyFocus: "Management accounting, financial reporting, planning and strategy, building on my accounting and audit experience."
   }
 ];
 

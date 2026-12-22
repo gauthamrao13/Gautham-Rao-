@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FileSpreadsheet, Sparkles, CheckCircle, TableProperties } from "lucide-react";
 import { PROJECTS_DATA } from "../data";
 import { ProjectItem } from "../types";
+import UhnwFeature from "./UhnwFeature";
 
 interface ProjectsProps {
   isDarkMode: boolean;
@@ -70,6 +71,9 @@ export default function Projects({ isDarkMode }: ProjectsProps) {
             </button>
           ))}
         </div>
+
+        {/* Spotlight case study (always visible) */}
+        <UhnwFeature isDarkMode={isDarkMode} />
 
         {/* 1. ROW: Flagship Valuation Excel Models */}
         {excelModels.length > 0 && (

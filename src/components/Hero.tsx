@@ -74,7 +74,7 @@ export default function Hero({ isDarkMode }: HeroProps) {
             <p className={`text-base md:text-lg leading-relaxed max-w-2xl ${
               isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
             }`}>
-              MSc finance graduate with over two years of bookkeeping, reconciliation and audit experience. I keep ledgers accurate, close the month on time and automate the repetitive work with Excel, SQL and AI tools.
+              I am a finance graduate with an MSc in Money, Banking & Finance from Lancaster University and more than two years of experience in accounting and audit. I keep financial records that stand up to scrutiny, and I build valuation models that explain what the numbers mean.
             </p>
 
             {/* View on LinkedIn Button targeting bottom page as explicitly requested */}

@@ -48,19 +48,25 @@ export default function About({ isDarkMode }: AboutProps) {
             <h3 className={`text-xl sm:text-2xl font-bold tracking-tight ${
               isDarkMode ? "text-slate-200" : "text-slate-800"
             }`}>
-              Finance Graduate with Hands-on Accounting, Audit & Automation Experience
+              Trained in finance, grounded in accounting and audit
             </h3>
             
             <p className={`text-base leading-relaxed ${
               isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
             }`}>
-              I came into accounting through practice rather than theory. At Laxmi Finance I kept the books end to end for the firm and its small business clients, from invoices and petty cash through to GST returns and bank reconciliations. At Dexian, working within an in-house audit team, I saw the same numbers from the other side: what makes a record reliable and what a reviewer will question.
+              My career began in the detail. At Dexian, I worked in an in-house audit team across Indian and US entities, preparing month-end journals, investigating discrepancies and reporting to senior directors. At Laxmi Finance, I kept the books for the firm and its small business clients, from daily ledgers to year-end accounts. Between them I learned how a figure is produced, and what it takes for someone else to rely on it.
             </p>
 
             <p className={`text-base leading-relaxed ${
               isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
             }`}>
-              My MSc at Lancaster University added a wider understanding of risk, regulation and financial markets. I am now building my career in UK finance, working towards ACCA/CIMA, and I look for ways to make every process faster and more accurate.
+              At Lancaster University, I studied risk management, financial markets and quantitative methods. I now apply that training to independent research: a dividend discount valuation of Barclays, a discounted cash flow model of Tesla, and a £50 million portfolio analysis for a fictional family office.
+            </p>
+
+            <p className={`text-base leading-relaxed ${
+              isDarkMode ? "text-[#CBD5E1]" : "text-slate-600"
+            }`}>
+              I am based in the UK and working towards the CIMA qualification. I am looking for a role where careful accounting and sound analysis matter equally.
             </p>
 
             {/* Quick bullets */}

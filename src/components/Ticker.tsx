@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import { Newspaper } from "lucide-react";
+import { useState } from "react";
+import { Newspaper, Pause, Play } from "lucide-react";
 
 // Fixed, dated headlines. Nothing here is live: edit this list to change the strip.
 const HEADLINES = [
@@ -51,21 +51,11 @@ function HeadlineList({ hidden = false }: { hidden?: boolean }) {
 }
 
 export default function Ticker() {
-  const [current, setCurrent] = useState(0);
   const [paused, setPaused] = useState(false);
-
-  // Used only when the visitor's device asks for reduced motion.
-  useEffect(() => {
-    if (paused) return;
-    const timer = setInterval(() => setCurrent((n) => (n + 1) % HEADLINES.length), 6000);
-    return () => clearInterval(timer);
-  }, [paused]);
 
   return (
     <section
       aria-label="Finance brief"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
       className="w-full bg-[#111827] border-y border-[#334155] overflow-hidden relative z-40 shadow-xl"
     >
       <div className="absolute left-0 top-0 bottom-0 bg-[#D4AF37] px-2.5 md:px-4 text-[10px] font-mono text-[#0B1426] flex items-center justify-center gap-2 font-extrabold tracking-widest uppercase z-50 shadow-lg border-r border-[#334155]">
@@ -73,25 +63,25 @@ export default function Ticker() {
         Finance Brief
       </div>
 
-      <div className="h-[36px] pl-32 md:pl-36 overflow-hidden">
-        {/* Scrolling strip. The list appears twice so the loop has no gap. It stops on hover. */}
-        <div className="motion-reduce:hidden">
-          <div className="flex animate-marquee whitespace-nowrap items-center hover:[animation-play-state:paused]!">
-            <HeadlineList />
-            <HeadlineList hidden />
-          </div>
-        </div>
-
-        {/* Reduced motion: one headline at a time, with no movement. */}
-        <div className="hidden motion-reduce:flex items-center gap-2.5 px-4 h-full whitespace-nowrap">
-          <span className="sm:hidden text-[11px] leading-[14px] font-sans font-semibold text-[#F8FAFC] whitespace-normal line-clamp-2">
-            {HEADLINES[current].text}
-          </span>
-          <div className="hidden sm:flex items-center gap-2.5 min-w-0">
-            <HeadlineItem item={HEADLINES[current]} />
-          </div>
+      <div className="h-[36px] ml-32 md:ml-36 mr-9 overflow-hidden">
+        {/* The list appears twice so the loop has no gap. It stops on hover or with the button. */}
+        <div
+          className="flex animate-marquee whitespace-nowrap items-center hover:[animation-play-state:paused]!"
+          style={paused ? { animationPlayState: "paused" } : undefined}
+        >
+          <HeadlineList />
+          <HeadlineList hidden />
         </div>
       </div>
+
+      <button
+        type="button"
+        onClick={() => setPaused((p) => !p)}
+        aria-label={paused ? "Play headlines" : "Pause headlines"}
+        className="absolute right-0 top-0 bottom-0 w-9 flex items-center justify-center bg-[#111827] border-l border-[#334155] text-[#D4AF37] hover:text-white cursor-pointer z-50"
+      >
+        {paused ? <Play className="w-3.5 h-3.5" /> : <Pause className="w-3.5 h-3.5" />}
+      </button>
     </section>
   );
 }

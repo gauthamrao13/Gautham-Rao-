@@ -25,7 +25,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     id: "tesla-dcf",
     title: "Tesla Inc. Intrinsic Valuation Model (DCF)",
     category: "Valuation",
-    description: "A five-year free cash flow DCF of Tesla with bull, base and bear cases, a terminal value, and a sensitivity table for WACC and long-term growth. It values the core business only, so it leaves out robotaxi, energy storage and AI.",
+    description: "A five-year free cash flow DCF of Tesla with bull, base and bear cases, a terminal value, and a sensitivity table for WACC and long-term growth. It starts from Tesla's total revenue, including energy and services, and gives no extra value to robotaxi or AI.",
     keySkills: ["Valuation Modelling", "Scenario Analysis", "Cash Flow Forecasting", "Sensitivity Analysis", "Python & Excel"],
     excelUrl: "/assets/Tesla_DCF_Valuation_Model.xlsx",
     googleSheetUrl: "https://docs.google.com/spreadsheets/d/1xRBssxv0Uqqszb0xBxN5EtSH5_gQggi6BjTwHFNZTfs/edit?usp=drive_link",
